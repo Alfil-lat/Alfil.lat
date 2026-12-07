@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfil Consultoría · Sitio en preparación</title>
+<meta name="description" content="Alfil Consultoría: regulación, automatización, identidad, operaciones, logística y sostenibilidad. Proyectos de 1 a 6 semanas con precio fijo.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIC01IDExMCAxMTAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iU8OtbWJvbG8gZGUgQWxmaWwiIGNsYXNzPSIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBvbHlnb24gcG9pbnRzPSI1NSwwIDExMCwxMDAgNzYsMTAwIDU1LDU4IDM0LDEwMCAwLDEwMCIgZmlsbD0iIzExMTExMSI+PC9wb2x5Z29uPjxwb2x5Z29uIHBvaW50cz0iNjkuMzAsMjYgODAuMzAsNDYgMzYsNTIiIGZpbGw9IiNENjAwNkYiPjwvcG9seWdvbj48Y2lyY2xlIGN4PSI1NSIgY3k9Ijg2IiByPSIxMCIgZmlsbD0iI0Q2MDA2RiI+PC9jaXJjbGU+PC9zdmc+">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Archivo,Arial,Helvetica,sans-serif;color:#111111;background:#FFFFFF;-webkit-font-smoothing:antialiased;min-height:100dvh;display:flex;flex-direction:column}
+a{color:inherit}
+.w{width:min(1280px,100% - 48px);margin:0 auto}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B6B6B}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#111111;color:#FFFFFF;font-weight:700;font-size:15px;padding:15px 22px;text-decoration:none;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+a:focus-visible{outline:2px solid #D6006F;outline-offset:3px}
+
+header{border-bottom:1px solid #E4E4E4}
+header .w{display:flex;justify-content:center;align-items:center;padding:28px 0}
+
+.hero{flex:1;display:flex;align-items:center;padding:56px 0}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:stretch}
+.txt{background:#FFFFFF;padding:40px 56px 40px 0;display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(42px,5.4vw,80px);line-height:.96;letter-spacing:-.045em;font-weight:800;margin:20px 0 0}
+.lead{font-size:19px;line-height:1.5;color:#4F4F4F;margin:26px 0 36px;max-width:40ch}
+.acc{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.lnk{font-weight:700;font-size:15px;text-decoration:none;border-bottom:2px solid #111111;padding-bottom:3px}
+
+.mos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));min-height:calc(min(1280px, 100vw - 48px) * 1.05 / 2.05)}
+.mos .t{min-height:0}
+.t{position:relative;overflow:hidden}
+.t > svg{display:block}
+.q{background:var(--c)}
+.q i{position:absolute;inset:0;background:var(--d);border-radius:0 0 0 100%}
+.tr{background:var(--c)}
+.tr i{position:absolute;inset:0;background:var(--d);clip-path:polygon(0 100%,100% 0,100% 100%)}
+.s{background:#111111;display:flex;align-items:center;justify-content:center}
+.s div{width:58%}
+.grande{grid-column:2/4;grid-row:2/4}
+.grande div{width:54%}
+.p{display:flex;align-items:flex-end;padding:16px;font-weight:800;font-size:clamp(15px,1.6vw,22px);letter-spacing:-.02em;line-height:1.05}
+.sv{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6%;padding:10px;text-align:center}
+.sv .ico{width:56%}
+.sv .ico svg{width:100%;height:auto;display:block}
+.sv span{font-family:Archivo,Arial,sans-serif;font-weight:700;font-size:clamp(12px,1.25vw,18px);letter-spacing:-.01em;line-height:1.1}
+.claro{background:#FFFFFF;box-shadow:inset 0 0 0 1px #E4E4E4}
+.oscuro{background:#111111;color:#FFFFFF}
+.rosa{background:#D6006F;color:#FFFFFF}
+
+.cinta{background:#111111;color:#FFFFFF}
+.cinta ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 36px;padding:20px 0;font-weight:700;font-size:15px}
+.cinta li{display:flex;align-items:center;gap:10px}
+.cinta i{width:12px;height:12px;display:block}
+footer{border-top:1px solid #E4E4E4}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0}
+
+@media (max-width:900px){
+  .g{grid-template-columns:1fr}
+  header .w{padding:22px 0}
+  .hero{padding:0 0 0}
+  .txt{padding:44px 24px 56px}
+  .mono{font-size:13px}
+  h1{font-size:clamp(50px,12.4vw,96px);line-height:.94;margin-top:22px}
+  .lead{font-size:clamp(18px,2.7vw,22px);line-height:1.5;margin:28px 0 36px;max-width:34ch}
+  .acc{gap:24px 32px}
+  .btn{font-size:17px;padding:18px 26px}
+  .lnk{font-size:17px}
+
+  .hero{padding:0 0 40px}
+  .hero .w{width:100%}
+  .mos{min-height:100vw}
+  .sv span{font-size:clamp(11px,3.1vw,20px)}
+}
+@media (min-width:601px) and (max-width:900px){
+  .txt{padding:64px 48px 72px}
+  h1{font-size:clamp(56px,9vw,76px)}
+  .lead{font-size:20px;max-width:40ch}
+  .mos{margin:0 48px;min-height:calc(100vw - 96px)}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a href="/" aria-label="Alfil, inicio"><svg viewBox="0 0 464 100" role="img" aria-label="Alfil" style="height: 30px; width: 139px; display: block; flex-shrink: 0"><g fill="#111111"><polygon points="55,0 110,100 76,100 55,58 34,100 0,100"></polygon><g transform="translate(10 0)"><g transform="translate(116 0)"><rect x="0" y="0" width="30" height="100"></rect><rect x="0" y="70" width="80" height="30"></rect></g><g transform="translate(212 0)"><rect x="0" y="0" width="30" height="100"></rect><rect x="0" y="0" width="100" height="30"></rect><rect x="0" y="42" width="70" height="26"></rect></g><rect x="328" y="0" width="30" height="100"></rect><g transform="translate(374 0)"><rect x="0" y="0" width="30" height="100"></rect><rect x="0" y="70" width="80" height="30"></rect></g></g></g><polygon points="69.30,26 80.30,46 36,52" fill="#D6006F"></polygon><circle cx="55" cy="86" r="10" fill="#D6006F"></circle></svg></a>
+</div></header>
+
+<section class="hero"><div class="w"><div class="g">
+  <div class="txt">
+    <div class="mono">Sitio en preparación</div>
+    <h1>Problemas concretos, resueltos en semanas.</h1>
+    <p class="lead">Seis especialistas en un solo equipo. Mientras terminamos el sitio, cuéntenos su problema: en 30 minutos le decimos cómo le podemos ayudar.</p>
+    <div class="acc">
+      <a class="btn" href="mailto:secretaria@alfil.lat?subject=Quiero%20agendar%2030%20minutos">Agendar 30 minutos &rarr;</a>
+      <a class="lnk" href="mailto:secretaria@alfil.lat">secretaria@alfil.lat</a>
+    </div>
+  </div>
+  <div class="mos"><div class="t sv" style="background:#E1251B;color:#FAFAFA"><div class="ico"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><rect width="100" height="100" fill="#E1251B"></rect><polygon points="50,8 66,50 50,92 34,50" fill="#FAFAFA"></polygon><circle cx="50" cy="50" r="8" fill="#E1251B"></circle></svg></div><span>Regulación</span></div><div class="t q" style="--c:#FFFFFF;--d:#1F4BFF"><i style="border-radius:0 0 0 100%"></i></div><div class="t tr" style="--c:#7B3FE4;--d:#FFFFFF"><i style="clip-path:polygon(0 100%,100% 0,100% 100%)"></i></div><div class="t sv" style="background:#7B3FE4;color:#FAFAFA"><div class="ico"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><rect width="100" height="100" fill="#7B3FE4"></rect><circle cx="50" cy="50" r="36" fill="#FAFAFA"></circle><circle cx="50" cy="50" r="23" fill="#7B3FE4"></circle><circle cx="50" cy="50" r="10" fill="#FAFAFA"></circle></svg></div><span>Identidad</span></div><div class="t tr" style="--c:#FFFFFF;--d:#F5B400"><i style="clip-path:polygon(0 0,100% 0,100% 100%)"></i></div><div class="t s grande"><div><svg viewBox="0 -5 110 110" role="img" aria-label="Símbolo de Alfil" class="" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><polygon points="55,0 110,100 76,100 55,58 34,100 0,100" fill="#FFFFFF"></polygon><polygon points="69.30,26 80.30,46 36,52" fill="#D6006F"></polygon><circle cx="55" cy="86" r="10" fill="#D6006F"></circle></svg></div></div><div class="t sv" style="background:#1F4BFF;color:#FAFAFA"><div class="ico"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><rect width="100" height="100" fill="#1F4BFF"></rect><circle cx="50" cy="50" r="27" fill="#FAFAFA"></circle><rect x="42" y="10" width="16" height="16" fill="#FAFAFA"></rect><rect x="42" y="74" width="16" height="16" fill="#FAFAFA"></rect><rect x="10" y="42" width="16" height="16" fill="#FAFAFA"></rect><rect x="74" y="42" width="16" height="16" fill="#FAFAFA"></rect><rect x="42" y="42" width="16" height="16" fill="#1F4BFF"></rect></svg></div><span>Automatización</span></div><div class="t sv" style="background:#00A86B;color:#111111"><div class="ico"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><rect width="100" height="100" fill="#00A86B"></rect><path d="M50,42 A28,28 0 0 1 22,14 A28,28 0 0 1 50,42 Z" fill="#111111"></path><path d="M50,42 A28,28 0 0 0 78,14 A28,28 0 0 0 50,42 Z" fill="#111111"></path><rect x="12" y="46" width="76" height="10" fill="#111111"></rect><polygon points="34,62 66,62 50,92" fill="#111111"></polygon></svg></div><span>Sostenibilidad</span></div><div class="t q" style="--c:#FFFFFF;--d:#E1251B"><i style="border-radius:100% 0 0 0"></i></div><div class="t q" style="--c:#FFFFFF;--d:#00AFC4"><i style="border-radius:0 0 100% 0"></i></div><div class="t sv" style="background:#F5B400;color:#111111"><div class="ico"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><rect width="100" height="100" fill="#F5B400"></rect><polygon points="12,62 12,32 38,62" fill="#111111"></polygon><polygon points="38,62 38,32 64,62" fill="#111111"></polygon><polygon points="64,62 64,32 90,62" fill="#111111"></polygon><rect x="12" y="68" width="78" height="20" fill="#111111"></rect></svg></div><span>Operaciones</span></div><div class="t sv" style="background:#00AFC4;color:#111111"><div class="ico"><svg viewBox="0 0 100 100" aria-hidden="true" style="width: 100%; height: 100%; display: block; flex-shrink: 0"><rect width="100" height="100" fill="#00AFC4"></rect><rect x="10" y="22" width="80" height="12" fill="#111111"></rect><path d="M10,88 V42 H90 V88 H74 A24,24 0 0 0 26,88 Z" fill="#111111"></path></svg></div><span>Logística</span></div><div class="t tr" style="--c:#FFFFFF;--d:#00A86B"><i style="clip-path:polygon(0 100%,100% 0,100% 100%)"></i></div></div>
+</div></div></section>
+
+<footer><div class="w mono"><span>© 2026 Alfil Consultoría</span><span>Monterrey · CDMX · Riviera Maya</span></div></footer>
+</body>
+</html>
